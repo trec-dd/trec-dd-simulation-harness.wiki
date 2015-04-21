@@ -11,3 +11,7 @@ Change to the appropriate directory:
 Install the package:
 
     sudo python setup.py install
+
+If setuptools is not installed, install it with:
+
+    wget https://bootstrap.pypa.io/ez_setup.py -O - | sudo python
